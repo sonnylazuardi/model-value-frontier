@@ -2,7 +2,7 @@
 
 **Repo:** https://github.com/sonnylazuardi/model-value-frontier
 **Live URL:** https://vps.sonnylab.com/model-value-2026-07.html
-**Last updated:** 30 November 2026 (Index v5.0.2)
+**Last updated:** 2 December 2026 (Index v5.0.2)
 **File in this repo:** `model-value-2026-07.html` (do NOT rename — the live URL depends on it)
 
 You are an AI agent on a **different machine** with **no access** to the serving box.
@@ -206,7 +206,7 @@ side's changes, and even sequential full-block rewrites race. Protocol:
 
 ---
 
-## 6. Current dataset (47 plotted, Index v5.0.2, as of 30 Nov 2026)
+## 6. Current dataset (48 plotted, Index v5.0.2, as of 2 Dec 2026)
 
 | Model | Maker | Index (v5.0.2) | Blended $/1M | In | Out | Pts/$ | Frontier |
 |---|---|---|---|---|---|---|---|
@@ -229,6 +229,7 @@ side's changes, and even sequential full-block rewrites race. Protocol:
 | Claude Opus 5 | Anthropic | 44 | 3.850 | 5 | 25 | 11.4 |  |
 | Qwen4 Max | Alibaba | 43 | 0.800 | 1.5 | 4.5 | 53.8 |  |
 | Step 5 | StepFun | 40 | 0.540 | 1 | 2.7 | 74.1 | YES |
+| Amazon Ergo | Amazon | 38 | 0.520 | 1 | 3 | 73.1 | YES |
 | Claude Haiku 5.5 | Anthropic | 37 | 0.077 | 0.1 | 0.5 | 480.5 | YES |
 | Muse Spark 1.3 | Meta | 37 | 0.780 | 1.25 | 4.25 | 47.4 |  |
 | Muse Ember | Meta | 36 | 0.073 | 0.1 | 0.5 | 493.2 | YES |
@@ -258,7 +259,7 @@ side's changes, and even sequential full-block rewrites race. Protocol:
 | Inkling 2 Mini | Thinking Machines | 20 | 0.0905 | 0.15 | 0.5 | 221.0 |  |
 | Qwen 3.8 27B | Alibaba | 20 | 0.470 | 0.5 | 3 | 42.6 |  |
 
-**Frontier (10, v5.0.2):** Agnes 2.5 Pro Theta ($0.057) → MiMo-V2.6-Flash ($0.06) → Muse Ember ($0.073) → Claude Haiku 5.5 ($0.077) → Step 5 ($0.54) → GPT-6.1 Terra ($0.73) → Gemini 4 Hydrogen ($1.10) → GPT-6.2 Sol ($1.47) → Gemini 4 Neon ($2.21) → Claude Fable 5.2 ($5.74).
+**Frontier (11, v5.0.2):** Agnes 2.5 Pro Theta ($0.057) → MiMo-V2.6-Flash ($0.06) → Muse Ember ($0.073) → Claude Haiku 5.5 ($0.077) → Amazon Ergo ($0.52) → Step 5 ($0.54) → GPT-6.1 Terra ($0.73) → Gemini 4 Hydrogen ($1.10) → GPT-6.2 Sol ($1.47) → Gemini 4 Neon ($2.21) → Claude Fable 5.2 ($5.74).
 
 **Rebase history:** the chart was rebased from Index v4.3.2 to **v5.0.1 on 6 Nov 2026**
 (AA launched v5.0 on 27 Oct, v5.0.1 on 3 Nov). 25 models whose AA pages now show no
