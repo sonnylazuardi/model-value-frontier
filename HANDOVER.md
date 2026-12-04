@@ -2,7 +2,7 @@
 
 **Repo:** https://github.com/sonnylazuardi/model-value-frontier
 **Live URL:** https://vps.sonnylab.com/model-value-2026-07.html
-**Last updated:** 2 December 2026 (Index v5.0.2)
+**Last updated:** 4 December 2026 (Index v5.0.2)
 **File in this repo:** `model-value-2026-07.html` (do NOT rename — the live URL depends on it)
 
 You are an AI agent on a **different machine** with **no access** to the serving box.
@@ -99,7 +99,7 @@ Never invent numbers. In particular:
    - Keep the array roughly sorted by Index desc for readability (code sorts
      independently **except** for stable-sort ties — order matters there).
    - `elo:null` renders as an em dash (Arena Elo is sparse — only set it when known).
-3. **Check axis domains still fit** (current: x 0.04–11 log, y 15–68; plot floor Index 20) (scatter IIFE):
+3. **Check axis domains still fit** (current: x 0.025–11 log, y 15–68; plot floor Index 20) (scatter IIFE):
    - `x0`/`x1` are `Math.log10(...)` bounds — widen if a blend falls outside,
      and add a matching tick to the tick array.
    - `y0`/`y1` likewise — widen if an Index exceeds them or a label clips, and
@@ -206,7 +206,7 @@ side's changes, and even sequential full-block rewrites race. Protocol:
 
 ---
 
-## 6. Current dataset (48 plotted, Index v5.0.2, as of 2 Dec 2026)
+## 6. Current dataset (51 plotted, Index v5.0.2, as of 4 Dec 2026)
 
 | Model | Maker | Index (v5.0.2) | Blended $/1M | In | Out | Pts/$ | Frontier |
 |---|---|---|---|---|---|---|---|
@@ -228,6 +228,7 @@ side's changes, and even sequential full-block rewrites race. Protocol:
 | Muse Wonder | Meta | 44 | 2.940 | 4 | 20 | 15.0 |  |
 | Claude Opus 5 | Anthropic | 44 | 3.850 | 5 | 25 | 11.4 |  |
 | Qwen4 Max | Alibaba | 43 | 0.800 | 1.5 | 4.5 | 53.8 |  |
+| GLM-5.4 | Z.ai | 42 | 0.900 | 1.4 | 4.4 | 46.7 |  |
 | Step 5 | StepFun | 40 | 0.540 | 1 | 2.7 | 74.1 | YES |
 | Amazon Ergo | Amazon | 38 | 0.520 | 1 | 3 | 73.1 | YES |
 | Claude Haiku 5.5 | Anthropic | 37 | 0.077 | 0.1 | 0.5 | 480.5 | YES |
@@ -251,15 +252,17 @@ side's changes, and even sequential full-block rewrites race. Protocol:
 | GLM-5.3 Flash | Z.ai | 28 | 0.100 | 0.15 | 0.5 | 280.0 |  |
 | MiMo-V2.6-Flash | Xiaomi | 27 | 0.060 | 0.14 | 0.28 | 450.0 | YES |
 | Mistral Large 4 | Mistral | 26 | 0.400 | 0.7 | 2.1 | 65.0 |  |
+| Qwen4 35B A3B | Alibaba | 25 | 0.0501 | 0.06 | 0.36 | 499.0 | YES |
 | Muse Spark Open | Meta | 25 | 0.780 | 1.25 | 4.25 | 32.1 |  |
-| Agnes 2.5 Pro Theta | Sapiens AI | 24 | 0.057 | 0.1 | 0.3 | 421.1 | YES |
+| Tencent Hy4 Flash | Tencent | 24 | 0.0442 | 0.07 | 0.28 | 543.0 | YES |
+| Agnes 2.5 Pro Theta | Sapiens AI | 24 | 0.057 | 0.1 | 0.3 | 421.1 |  |
 | GPT-5.6 Luna | OpenAI | 24 | 0.170 | 0.2 | 1.2 | 141.2 |  |
 | Quasar 1.2 358B | Multiverse Computing | 23 | 0.0592 | 0.11 | 0.33 | 388.5 |  |
 | DeepSeek V4 Pro 0813 | DeepSeek | 23 | 0.690 | 1.32 | 3.96 | 33.3 |  |
 | Inkling 2 Mini | Thinking Machines | 20 | 0.0905 | 0.15 | 0.5 | 221.0 |  |
 | Qwen 3.8 27B | Alibaba | 20 | 0.470 | 0.5 | 3 | 42.6 |  |
 
-**Frontier (11, v5.0.2):** Agnes 2.5 Pro Theta ($0.057) → MiMo-V2.6-Flash ($0.06) → Muse Ember ($0.073) → Claude Haiku 5.5 ($0.077) → Amazon Ergo ($0.52) → Step 5 ($0.54) → GPT-6.1 Terra ($0.73) → Gemini 4 Hydrogen ($1.10) → GPT-6.2 Sol ($1.47) → Gemini 4 Neon ($2.21) → Claude Fable 5.2 ($5.74).
+**Frontier (12, v5.0.2):** Tencent Hy4 Flash ($0.0442) → Qwen4 35B A3B ($0.0501) → MiMo-V2.6-Flash ($0.06) → Muse Ember ($0.073) → Claude Haiku 5.5 ($0.077) → Amazon Ergo ($0.52) → Step 5 ($0.54) → GPT-6.1 Terra ($0.73) → Gemini 4 Hydrogen ($1.10) → GPT-6.2 Sol ($1.47) → Gemini 4 Neon ($2.21) → Claude Fable 5.2 ($5.74).
 
 **Rebase history:** the chart was rebased from Index v4.3.2 to **v5.0.1 on 6 Nov 2026**
 (AA launched v5.0 on 27 Oct, v5.0.1 on 3 Nov). 25 models whose AA pages now show no
