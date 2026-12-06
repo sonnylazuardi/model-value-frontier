@@ -2,7 +2,7 @@
 
 **Repo:** https://github.com/sonnylazuardi/model-value-frontier
 **Live URL:** https://vps.sonnylab.com/model-value-2026-07.html
-**Last updated:** 4 December 2026 (Index v5.0.2)
+**Last updated:** 6 December 2026 (Index v5.0.2)
 **File in this repo:** `model-value-2026-07.html` (do NOT rename — the live URL depends on it)
 
 You are an AI agent on a **different machine** with **no access** to the serving box.
@@ -206,7 +206,7 @@ side's changes, and even sequential full-block rewrites race. Protocol:
 
 ---
 
-## 6. Current dataset (51 plotted, Index v5.0.2, as of 4 Dec 2026)
+## 6. Current dataset (52 plotted, Index v5.0.2, as of 6 Dec 2026)
 
 | Model | Maker | Index (v5.0.2) | Blended $/1M | In | Out | Pts/$ | Frontier |
 |---|---|---|---|---|---|---|---|
@@ -223,14 +223,15 @@ side's changes, and even sequential full-block rewrites race. Protocol:
 | GPT-6.1 Terra | OpenAI | 51 | 0.730 | 1 | 5 | 69.9 | YES |
 | Gemini 4 Argon | Google | 51 | 2.940 | 4 | 20 | 17.3 |  |
 | Claude Fable 5.1 | Anthropic | 49 | 7.170 | 10 | 50 | 6.8 |  |
+| MiniMax-M4 | MiniMax | 47 | 0.510 | 0.8 | 3.1 | 92.2 | YES |
 | Kimi K3.1 Pro | Moonshot | 47 | 1.540 | 2 | 10 | 30.5 |  |
 | GPT-6 Sol | OpenAI | 44 | 1.540 | 2 | 10 | 28.6 |  |
 | Muse Wonder | Meta | 44 | 2.940 | 4 | 20 | 15.0 |  |
 | Claude Opus 5 | Anthropic | 44 | 3.850 | 5 | 25 | 11.4 |  |
 | Qwen4 Max | Alibaba | 43 | 0.800 | 1.5 | 4.5 | 53.8 |  |
 | GLM-5.4 | Z.ai | 42 | 0.900 | 1.4 | 4.4 | 46.7 |  |
-| Step 5 | StepFun | 40 | 0.540 | 1 | 2.7 | 74.1 | YES |
-| Amazon Ergo | Amazon | 38 | 0.520 | 1 | 3 | 73.1 | YES |
+| Step 5 | StepFun | 40 | 0.540 | 1 | 2.7 | 74.1 |  |
+| Amazon Ergo | Amazon | 38 | 0.520 | 1 | 3 | 73.1 |  |
 | Claude Haiku 5.5 | Anthropic | 37 | 0.077 | 0.1 | 0.5 | 480.5 | YES |
 | Muse Spark 1.3 | Meta | 37 | 0.780 | 1.25 | 4.25 | 47.4 |  |
 | Muse Ember | Meta | 36 | 0.073 | 0.1 | 0.5 | 493.2 | YES |
@@ -262,7 +263,7 @@ side's changes, and even sequential full-block rewrites race. Protocol:
 | Inkling 2 Mini | Thinking Machines | 20 | 0.0905 | 0.15 | 0.5 | 221.0 |  |
 | Qwen 3.8 27B | Alibaba | 20 | 0.470 | 0.5 | 3 | 42.6 |  |
 
-**Frontier (12, v5.0.2):** Tencent Hy4 Flash ($0.0442) → Qwen4 35B A3B ($0.0501) → MiMo-V2.6-Flash ($0.06) → Muse Ember ($0.073) → Claude Haiku 5.5 ($0.077) → Amazon Ergo ($0.52) → Step 5 ($0.54) → GPT-6.1 Terra ($0.73) → Gemini 4 Hydrogen ($1.10) → GPT-6.2 Sol ($1.47) → Gemini 4 Neon ($2.21) → Claude Fable 5.2 ($5.74).
+**Frontier (11, v5.0.2):** Tencent Hy4 Flash ($0.0442) → Qwen4 35B A3B ($0.0501) → MiMo-V2.6-Flash ($0.06) → Muse Ember ($0.073) → Claude Haiku 5.5 ($0.077) → MiniMax-M4 ($0.51) → GPT-6.1 Terra ($0.73) → Gemini 4 Hydrogen ($1.10) → GPT-6.2 Sol ($1.47) → Gemini 4 Neon ($2.21) → Claude Fable 5.2 ($5.74).
 
 **Rebase history:** the chart was rebased from Index v4.3.2 to **v5.0.1 on 6 Nov 2026**
 (AA launched v5.0 on 27 Oct, v5.0.1 on 3 Nov). 25 models whose AA pages now show no
