@@ -2,7 +2,7 @@
 
 **Repo:** https://github.com/sonnylazuardi/model-value-frontier
 **Live URL:** https://vps.sonnylab.com/model-value-2026-07.html
-**Last updated:** 6 December 2026 (Index v5.0.2)
+**Last updated:** 9 December 2026 (Index v5.0.2)
 **File in this repo:** `model-value-2026-07.html` (do NOT rename — the live URL depends on it)
 
 You are an AI agent on a **different machine** with **no access** to the serving box.
@@ -206,7 +206,7 @@ side's changes, and even sequential full-block rewrites race. Protocol:
 
 ---
 
-## 6. Current dataset (52 plotted, Index v5.0.2, as of 6 Dec 2026)
+## 6. Current dataset (53 plotted, Index v5.0.2, as of 9 Dec 2026)
 
 | Model | Maker | Index (v5.0.2) | Blended $/1M | In | Out | Pts/$ | Frontier |
 |---|---|---|---|---|---|---|---|
@@ -238,6 +238,7 @@ side's changes, and even sequential full-block rewrites race. Protocol:
 | Tencent Hy4 | Tencent | 35 | 0.450 | 0.834 | 2.501 | 77.8 |  |
 | Grok 4.7 | xAI | 35 | 1.350 | 2 | 6 | 25.9 |  |
 | Qwen 3.8 Max | Alibaba | 34 | 1.180 | 2 | 6 | 28.8 |  |
+| Ling 3.2 Flash | InclusionAI | 33 | 0.0475 | 0.075 | 0.22 | 694.7 | YES |
 | DeepSeek V4.1 Flash 1017 | DeepSeek | 32 | 0.180 | 0.3 | 1.2 | 177.8 |  |
 | GLM-5.3 | Z.ai | 32 | 0.900 | 1.4 | 4.4 | 35.6 |  |
 | GPT-5.6 Terra | OpenAI | 32 | 1.740 | 2 | 12 | 18.4 |  |
@@ -251,9 +252,9 @@ side's changes, and even sequential full-block rewrites race. Protocol:
 | GPT-6 Luna | OpenAI | 28 | 0.080 | 0.1 | 0.5 | 350.0 |  |
 | Qwen 3.8 Flash Next | Alibaba | 28 | 0.088 | 0.15 | 0.47 | 318.2 |  |
 | GLM-5.3 Flash | Z.ai | 28 | 0.100 | 0.15 | 0.5 | 280.0 |  |
-| MiMo-V2.6-Flash | Xiaomi | 27 | 0.060 | 0.14 | 0.28 | 450.0 | YES |
+| MiMo-V2.6-Flash | Xiaomi | 27 | 0.060 | 0.14 | 0.28 | 450.0 |  |
 | Mistral Large 4 | Mistral | 26 | 0.400 | 0.7 | 2.1 | 65.0 |  |
-| Qwen4 35B A3B | Alibaba | 25 | 0.0501 | 0.06 | 0.36 | 499.0 | YES |
+| Qwen4 35B A3B | Alibaba | 25 | 0.0501 | 0.06 | 0.36 | 499.0 |  |
 | Muse Spark Open | Meta | 25 | 0.780 | 1.25 | 4.25 | 32.1 |  |
 | Tencent Hy4 Flash | Tencent | 24 | 0.0442 | 0.07 | 0.28 | 543.0 | YES |
 | Agnes 2.5 Pro Theta | Sapiens AI | 24 | 0.057 | 0.1 | 0.3 | 421.1 |  |
@@ -263,7 +264,7 @@ side's changes, and even sequential full-block rewrites race. Protocol:
 | Inkling 2 Mini | Thinking Machines | 20 | 0.0905 | 0.15 | 0.5 | 221.0 |  |
 | Qwen 3.8 27B | Alibaba | 20 | 0.470 | 0.5 | 3 | 42.6 |  |
 
-**Frontier (11, v5.0.2):** Tencent Hy4 Flash ($0.0442) → Qwen4 35B A3B ($0.0501) → MiMo-V2.6-Flash ($0.06) → Muse Ember ($0.073) → Claude Haiku 5.5 ($0.077) → MiniMax-M4 ($0.51) → GPT-6.1 Terra ($0.73) → Gemini 4 Hydrogen ($1.10) → GPT-6.2 Sol ($1.47) → Gemini 4 Neon ($2.21) → Claude Fable 5.2 ($5.74).
+**Frontier (10, v5.0.2):** Tencent Hy4 Flash ($0.0442) → Ling 3.2 Flash ($0.0475) → Muse Ember ($0.073) → Claude Haiku 5.5 ($0.077) → MiniMax-M4 ($0.51) → GPT-6.1 Terra ($0.73) → Gemini 4 Hydrogen ($1.10) → GPT-6.2 Sol ($1.47) → Gemini 4 Neon ($2.21) → Claude Fable 5.2 ($5.74).
 
 **Rebase history:** the chart was rebased from Index v4.3.2 to **v5.0.1 on 6 Nov 2026**
 (AA launched v5.0 on 27 Oct, v5.0.1 on 3 Nov). 25 models whose AA pages now show no
