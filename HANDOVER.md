@@ -206,7 +206,7 @@ side's changes, and even sequential full-block rewrites race. Protocol:
 
 ---
 
-## 6. Current dataset (53 plotted, Index v5.0.2, as of 9 Dec 2026)
+## 6. Current dataset (54 plotted, Index v5.0.2, as of 9 Dec 2026)
 
 | Model | Maker | Index (v5.0.2) | Blended $/1M | In | Out | Pts/$ | Frontier |
 |---|---|---|---|---|---|---|---|
@@ -230,11 +230,12 @@ side's changes, and even sequential full-block rewrites race. Protocol:
 | Claude Opus 5 | Anthropic | 44 | 3.850 | 5 | 25 | 11.4 |  |
 | Qwen4 Max | Alibaba | 43 | 0.800 | 1.5 | 4.5 | 53.8 |  |
 | GLM-5.4 | Z.ai | 42 | 0.900 | 1.4 | 4.4 | 46.7 |  |
+| Muse Ember 1.1 | Meta | 41 | 0.0504 | 0.07 | 0.35 | 813.5 | YES |
 | Step 5 | StepFun | 40 | 0.540 | 1 | 2.7 | 74.1 |  |
 | Amazon Ergo | Amazon | 38 | 0.520 | 1 | 3 | 73.1 |  |
-| Claude Haiku 5.5 | Anthropic | 37 | 0.077 | 0.1 | 0.5 | 480.5 | YES |
+| Claude Haiku 5.5 | Anthropic | 37 | 0.077 | 0.1 | 0.5 | 480.5 |  |
 | Muse Spark 1.3 | Meta | 37 | 0.780 | 1.25 | 4.25 | 47.4 |  |
-| Muse Ember | Meta | 36 | 0.073 | 0.1 | 0.5 | 493.2 | YES |
+| Muse Ember | Meta | 36 | 0.073 | 0.1 | 0.5 | 493.2 |  |
 | Tencent Hy4 | Tencent | 35 | 0.450 | 0.834 | 2.501 | 77.8 |  |
 | Grok 4.7 | xAI | 35 | 1.350 | 2 | 6 | 25.9 |  |
 | Qwen 3.8 Max | Alibaba | 34 | 1.180 | 2 | 6 | 28.8 |  |
@@ -264,7 +265,7 @@ side's changes, and even sequential full-block rewrites race. Protocol:
 | Inkling 2 Mini | Thinking Machines | 20 | 0.0905 | 0.15 | 0.5 | 221.0 |  |
 | Qwen 3.8 27B | Alibaba | 20 | 0.470 | 0.5 | 3 | 42.6 |  |
 
-**Frontier (10, v5.0.2):** Tencent Hy4 Flash ($0.0442) → Ling 3.2 Flash ($0.0475) → Muse Ember ($0.073) → Claude Haiku 5.5 ($0.077) → MiniMax-M4 ($0.51) → GPT-6.1 Terra ($0.73) → Gemini 4 Hydrogen ($1.10) → GPT-6.2 Sol ($1.47) → Gemini 4 Neon ($2.21) → Claude Fable 5.2 ($5.74).
+**Frontier (9, v5.0.2):** Tencent Hy4 Flash ($0.0442) → Ling 3.2 Flash ($0.0475) → Muse Ember 1.1 ($0.0504) → MiniMax-M4 ($0.51) → GPT-6.1 Terra ($0.73) → Gemini 4 Hydrogen ($1.10) → GPT-6.2 Sol ($1.47) → Gemini 4 Neon ($2.21) → Claude Fable 5.2 ($5.74).
 
 **Rebase history:** the chart was rebased from Index v4.3.2 to **v5.0.1 on 6 Nov 2026**
 (AA launched v5.0 on 27 Oct, v5.0.1 on 3 Nov). 25 models whose AA pages now show no
