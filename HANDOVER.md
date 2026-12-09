@@ -206,7 +206,7 @@ side's changes, and even sequential full-block rewrites race. Protocol:
 
 ---
 
-## 6. Current dataset (54 plotted, Index v5.0.2, as of 9 Dec 2026)
+## 6. Current dataset (55 plotted, Index v5.0.2, as of 9 Dec 2026)
 
 | Model | Maker | Index (v5.0.2) | Blended $/1M | In | Out | Pts/$ | Frontier |
 |---|---|---|---|---|---|---|---|
@@ -259,6 +259,7 @@ side's changes, and even sequential full-block rewrites race. Protocol:
 | Muse Spark Open | Meta | 25 | 0.780 | 1.25 | 4.25 | 32.1 |  |
 | Tencent Hy4 Flash | Tencent | 24 | 0.0442 | 0.07 | 0.28 | 543.0 | YES |
 | Agnes 2.5 Pro Theta | Sapiens AI | 24 | 0.057 | 0.1 | 0.3 | 421.1 |  |
+| Solar Mini 4.5 | Upstage | 24 | 0.067 | 0.1 | 0.4 | 358.2 |  |
 | GPT-5.6 Luna | OpenAI | 24 | 0.170 | 0.2 | 1.2 | 141.2 |  |
 | Quasar 1.2 358B | Multiverse Computing | 23 | 0.0592 | 0.11 | 0.33 | 388.5 |  |
 | DeepSeek V4 Pro 0813 | DeepSeek | 23 | 0.690 | 1.32 | 3.96 | 33.3 |  |
