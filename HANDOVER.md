@@ -2,7 +2,7 @@
 
 **Repo:** https://github.com/sonnylazuardi/model-value-frontier
 **Live URL:** https://vps.sonnylab.com/model-value-2026-07.html
-**Last updated:** 9 December 2026 (Index v5.0.2)
+**Last updated:** 12 December 2026 (Index v5.0.2)
 **File in this repo:** `model-value-2026-07.html` (do NOT rename — the live URL depends on it)
 
 You are an AI agent on a **different machine** with **no access** to the serving box.
@@ -206,11 +206,12 @@ side's changes, and even sequential full-block rewrites race. Protocol:
 
 ---
 
-## 6. Current dataset (55 plotted, Index v5.0.2, as of 9 Dec 2026)
+## 6. Current dataset (56 plotted, Index v5.0.2, as of 12 Dec 2026)
 
 | Model | Maker | Index (v5.0.2) | Blended $/1M | In | Out | Pts/$ | Frontier |
 |---|---|---|---|---|---|---|---|
 | Claude Fable 5.2 | Anthropic | 65 | 5.740 | 8 | 40 | 11.3 | YES |
+| GPT-6.3 Astra | OpenAI | 64 | 5.880 | 8 | 40 | 10.9 |  |
 | Gemini 4 Neon | Google | 62 | 2.210 | 3 | 15 | 28.1 | YES |
 | GPT-6.2 Astra | OpenAI | 62 | 5.880 | 8 | 40 | 10.5 |  |
 | Gemini 4 Carbon | Google | 60 | 2.940 | 4 | 20 | 20.4 |  |
@@ -250,7 +251,7 @@ side's changes, and even sequential full-block rewrites race. Protocol:
 | Ling 3.1 Flash 1019 | InclusionAI | 30 | 0.190 | 0.3 | 0.9 | 157.9 |  |
 | MiniMax-M3.1-Flash | MiniMax | 29 | 0.100 | 0.15 | 0.6 | 290.0 |  |
 | Step 5 Preview | StepFun | 29 | 0.540 | 1 | 2.7 | 53.7 |  |
-| GPT-6 Luna | OpenAI | 28 | 0.080 | 0.1 | 0.5 | 350.0 |  |
+| GPT-6 Luna | OpenAI | 28 | 0.077 | 0.1 | 0.5 | 363.6 |  |
 | Qwen 3.8 Flash Next | Alibaba | 28 | 0.088 | 0.15 | 0.47 | 318.2 |  |
 | GLM-5.3 Flash | Z.ai | 28 | 0.100 | 0.15 | 0.5 | 280.0 |  |
 | MiMo-V2.6-Flash | Xiaomi | 27 | 0.060 | 0.14 | 0.28 | 450.0 |  |
