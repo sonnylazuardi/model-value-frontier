@@ -2,7 +2,7 @@
 
 **Repo:** https://github.com/sonnylazuardi/model-value-frontier
 **Live URL:** https://vps.sonnylab.com/model-value-2026-07.html
-**Last updated:** 16 December 2026 (Index v5.0.2)
+**Last updated:** 18 December 2026 (Index v5.0.2)
 **File in this repo:** `model-value-2026-07.html` (do NOT rename — the live URL depends on it)
 
 You are an AI agent on a **different machine** with **no access** to the serving box.
@@ -206,7 +206,7 @@ side's changes, and even sequential full-block rewrites race. Protocol:
 
 ---
 
-## 6. Current dataset (57 plotted, Index v5.0.2, as of 16 Dec 2026)
+## 6. Current dataset (59 plotted, Index v5.0.2, as of 18 Dec 2026)
 
 | Model | Maker | Index (v5.0.2) | Blended $/1M | In | Out | Pts/$ | Frontier |
 |---|---|---|---|---|---|---|---|
@@ -233,10 +233,12 @@ side's changes, and even sequential full-block rewrites race. Protocol:
 | GLM-5.4 | Z.ai | 42 | 0.900 | 1.4 | 4.4 | 46.7 |  |
 | Muse Ember 1.1 | Meta | 41 | 0.0504 | 0.07 | 0.35 | 813.5 | YES |
 | DeepSeek V4.1 Flash 1214 | DeepSeek | 41 | 0.180 | 0.3 | 1.2 | 227.8 |  |
+| Mistral 5 Flash | Mistral | 40 | 0.120 | 0.21 | 0.6 | 333.3 |  |
 | Step 5 | StepFun | 40 | 0.540 | 1 | 2.7 | 74.1 |  |
 | Amazon Ergo | Amazon | 38 | 0.520 | 1 | 3 | 73.1 |  |
 | Claude Haiku 5.5 | Anthropic | 37 | 0.077 | 0.1 | 0.5 | 480.5 |  |
 | Muse Spark 1.3 | Meta | 37 | 0.780 | 1.25 | 4.25 | 47.4 |  |
+| Mistral 5 Nano | Mistral | 36 | 0.0597 | 0.1 | 0.3 | 603.0 |  |
 | Muse Ember | Meta | 36 | 0.073 | 0.1 | 0.5 | 493.2 |  |
 | Tencent Hy4 | Tencent | 35 | 0.450 | 0.834 | 2.501 | 77.8 |  |
 | Grok 4.7 | xAI | 35 | 1.350 | 2 | 6 | 25.9 |  |
