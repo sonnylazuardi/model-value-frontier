@@ -2,7 +2,7 @@
 
 **Repo:** https://github.com/sonnylazuardi/model-value-frontier
 **Live URL:** https://vps.sonnylab.com/model-value-2026-07.html
-**Last updated:** 18 December 2026 (Index v5.0.2)
+**Last updated:** 19 December 2026 (Index v5.1)
 **File in this repo:** `model-value-2026-07.html` (do NOT rename — the live URL depends on it)
 
 You are an AI agent on a **different machine** with **no access** to the serving box.
@@ -83,6 +83,8 @@ Never invent numbers. In particular:
 ---
 
 ## 3. How to add or update a model
+
+AA model pages are server-rendered, so `curl` works: the FAQ text states the headline score ("X (tier) scores N on the Artificial Analysis Intelligence Index") and the list and blended prices. A missing score sentence means no score on the current Index version. Use this to re-read every row when the version changes; do not rely on the leaderboard or a summarised fetch.
 
 1. **Get numbers from AA's own page**, not blogs:
    `https://artificialanalysis.ai/models/<slug>` — need Index, blended price,
@@ -206,71 +208,49 @@ side's changes, and even sequential full-block rewrites race. Protocol:
 
 ---
 
-## 6. Current dataset (59 plotted, Index v5.0.2, as of 18 Dec 2026)
+## 6. Current dataset (35 plotted, Index v5.1, as of 19 Dec 2026)
 
-| Model | Maker | Index (v5.0.2) | Blended $/1M | In | Out | Pts/$ | Frontier |
+| Model | Maker | Index (v5.1) | Blended $/1M | In | Out | Pts/$ | Frontier |
 |---|---|---|---|---|---|---|---|
-| Claude Fable 5.2 | Anthropic | 65 | 5.740 | 8 | 40 | 11.3 | YES |
-| GPT-6.3 Astra | OpenAI | 64 | 5.880 | 8 | 40 | 10.9 |  |
-| Gemini 4 Neon | Google | 62 | 2.210 | 3 | 15 | 28.1 | YES |
-| GPT-6.2 Astra | OpenAI | 62 | 5.880 | 8 | 40 | 10.5 |  |
-| Gemini 4 Carbon | Google | 60 | 2.940 | 4 | 20 | 20.4 |  |
-| Claude Opus 5.5 | Anthropic | 59 | 2.940 | 4 | 20 | 20.1 |  |
-| GPT-6.2 Sol | OpenAI | 57 | 1.470 | 2 | 10 | 38.8 | YES |
-| GPT-6 Astra | OpenAI | 57 | 7.700 | 10 | 50 | 7.4 |  |
-| Claude Sonnet 5.5 | Anthropic | 55 | 1.470 | 2 | 10 | 37.4 |  |
-| GPT-6.1 Sol | OpenAI | 55 | 1.470 | 2 | 10 | 37.4 |  |
-| Gemini 4 Hydrogen | Google | 54 | 1.100 | 1.5 | 7.5 | 49.1 | YES |
-| GPT-6.1 Terra | OpenAI | 51 | 0.730 | 1 | 5 | 69.9 | YES |
-| Gemini 4 Argon | Google | 51 | 2.940 | 4 | 20 | 17.3 |  |
-| Claude Fable 5.1 | Anthropic | 49 | 7.170 | 10 | 50 | 6.8 |  |
-| MiniMax-M4 | MiniMax | 47 | 0.510 | 0.8 | 3.1 | 92.2 | YES |
-| Kimi K3.1 Pro | Moonshot | 47 | 1.540 | 2 | 10 | 30.5 |  |
-| GPT-6 Sol | OpenAI | 44 | 1.540 | 2 | 10 | 28.6 |  |
-| Muse Wonder | Meta | 44 | 2.940 | 4 | 20 | 15.0 |  |
-| Claude Opus 5 | Anthropic | 44 | 3.850 | 5 | 25 | 11.4 |  |
-| Qwen4 Max | Alibaba | 43 | 0.800 | 1.5 | 4.5 | 53.8 |  |
-| GLM-5.4 | Z.ai | 42 | 0.900 | 1.4 | 4.4 | 46.7 |  |
-| Muse Ember 1.1 | Meta | 41 | 0.0504 | 0.07 | 0.35 | 813.5 | YES |
-| DeepSeek V4.1 Flash 1214 | DeepSeek | 41 | 0.180 | 0.3 | 1.2 | 227.8 |  |
-| Mistral 5 Flash | Mistral | 40 | 0.120 | 0.21 | 0.6 | 333.3 |  |
-| Step 5 | StepFun | 40 | 0.540 | 1 | 2.7 | 74.1 |  |
-| Amazon Ergo | Amazon | 38 | 0.520 | 1 | 3 | 73.1 |  |
-| Claude Haiku 5.5 | Anthropic | 37 | 0.077 | 0.1 | 0.5 | 480.5 |  |
-| Muse Spark 1.3 | Meta | 37 | 0.780 | 1.25 | 4.25 | 47.4 |  |
-| Mistral 5 Nano | Mistral | 36 | 0.0597 | 0.1 | 0.3 | 603.0 |  |
-| Muse Ember | Meta | 36 | 0.073 | 0.1 | 0.5 | 493.2 |  |
-| Tencent Hy4 | Tencent | 35 | 0.450 | 0.834 | 2.501 | 77.8 |  |
-| Grok 4.7 | xAI | 35 | 1.350 | 2 | 6 | 25.9 |  |
-| Qwen 3.8 Max | Alibaba | 34 | 1.180 | 2 | 6 | 28.8 |  |
-| Ling 3.2 Flash | InclusionAI | 33 | 0.0475 | 0.075 | 0.22 | 694.7 | YES |
-| DeepSeek V4.1 Flash 1017 | DeepSeek | 32 | 0.180 | 0.3 | 1.2 | 177.8 |  |
-| GLM-5.3 | Z.ai | 32 | 0.900 | 1.4 | 4.4 | 35.6 |  |
-| GPT-5.6 Terra | OpenAI | 32 | 1.740 | 2 | 12 | 18.4 |  |
-| Inkling 2 Small | Thinking Machines | 31 | 0.180 | 0.3 | 1 | 172.2 |  |
-| ERNIE 5.5 Flash Preview | Baidu | 31 | 0.190 | 0.28 | 1.13 | 163.2 |  |
-| Gemini 3.8 Flash | Google | 31 | 0.580 | 0.75 | 3.75 | 53.4 |  |
-| MiMo-V2.6-Pro | Xiaomi | 30 | 0.180 | 0.435 | 0.87 | 166.7 |  |
-| Ling 3.1 Flash 1019 | InclusionAI | 30 | 0.190 | 0.3 | 0.9 | 157.9 |  |
-| MiniMax-M3.1-Flash | MiniMax | 29 | 0.100 | 0.15 | 0.6 | 290.0 |  |
-| Step 5 Preview | StepFun | 29 | 0.540 | 1 | 2.7 | 53.7 |  |
-| GPT-6 Luna | OpenAI | 28 | 0.077 | 0.1 | 0.5 | 363.6 |  |
-| Qwen 3.8 Flash Next | Alibaba | 28 | 0.088 | 0.15 | 0.47 | 318.2 |  |
-| GLM-5.3 Flash | Z.ai | 28 | 0.100 | 0.15 | 0.5 | 280.0 |  |
-| MiMo-V2.6-Flash | Xiaomi | 27 | 0.060 | 0.14 | 0.28 | 450.0 |  |
-| Mistral Large 4 | Mistral | 26 | 0.400 | 0.7 | 2.1 | 65.0 |  |
-| Qwen4 35B A3B | Alibaba | 25 | 0.0501 | 0.06 | 0.36 | 499.0 |  |
-| Muse Spark Open | Meta | 25 | 0.780 | 1.25 | 4.25 | 32.1 |  |
-| Tencent Hy4 Flash | Tencent | 24 | 0.0442 | 0.07 | 0.28 | 543.0 | YES |
-| Agnes 2.5 Pro Theta | Sapiens AI | 24 | 0.057 | 0.1 | 0.3 | 421.1 |  |
-| Solar Mini 4.5 | Upstage | 24 | 0.067 | 0.1 | 0.4 | 358.2 |  |
-| GPT-5.6 Luna | OpenAI | 24 | 0.170 | 0.2 | 1.2 | 141.2 |  |
-| Quasar 1.2 358B | Multiverse Computing | 23 | 0.0592 | 0.11 | 0.33 | 388.5 |  |
-| DeepSeek V4 Pro 0813 | DeepSeek | 23 | 0.690 | 1.32 | 3.96 | 33.3 |  |
-| Inkling 2 Mini | Thinking Machines | 20 | 0.0905 | 0.15 | 0.5 | 221.0 |  |
-| Qwen 3.8 27B | Alibaba | 20 | 0.470 | 0.5 | 3 | 42.6 |  |
+| Claude Fable 5.2 | Anthropic | 62 | 5.740 | 8 | 40 | 10.8 | YES |
+| GPT-6.3 Astra | OpenAI | 61 | 5.880 | 8 | 40 | 10.4 |  |
+| Gemini 4 Neon | Google | 59 | 2.210 | 3 | 15 | 26.7 | YES |
+| Gemini Helium | Google | 55 | 1.100 | 1.5 | 7.5 | 50.0 | YES |
+| Claude Opus 5.5 | Anthropic | 55 | 2.940 | 4 | 20 | 18.7 |  |
+| Gemini 4 Carbon | Google | 55 | 2.940 | 4 | 20 | 18.7 |  |
+| GPT-6.2 Sol | OpenAI | 54 | 1.470 | 2 | 10 | 36.7 |  |
+| Claude Sonnet 5.5 | Anthropic | 52 | 1.470 | 2 | 10 | 35.4 |  |
+| Gemini 4 Hydrogen | Google | 50 | 1.100 | 1.5 | 7.5 | 45.5 |  |
+| GPT-6.1 Terra | OpenAI | 47 | 0.730 | 1 | 5 | 64.4 | YES |
+| MiniMax-M4 | MiniMax | 43 | 0.510 | 0.8 | 3.1 | 84.3 | YES |
+| Kimi K3.1 Pro | Moonshot | 43 | 1.540 | 2 | 10 | 27.9 |  |
+| Muse Wonder | Meta | 40 | 2.940 | 4 | 20 | 13.6 |  |
+| Qwen4 Max | Alibaba | 39 | 0.800 | 1.5 | 4.5 | 48.8 |  |
+| DeepSeek V4.1 Flash 1214 | DeepSeek | 38 | 0.180 | 0.3 | 1.2 | 211.1 | YES |
+| Muse Ember 1.1 | Meta | 37 | 0.0504 | 0.07 | 0.35 | 734.1 | YES |
+| Mistral 5 Flash | Mistral | 37 | 0.120 | 0.21 | 0.6 | 308.3 |  |
+| GLM-5.4 | Z.ai | 37 | 0.900 | 1.4 | 4.4 | 41.1 |  |
+| Step 5 | StepFun | 36 | 0.540 | 1 | 2.7 | 66.7 |  |
+| Amazon Ergo | Amazon | 35 | 0.520 | 1 | 3 | 67.3 |  |
+| Claude Haiku 5.5 | Anthropic | 34 | 0.077 | 0.1 | 0.5 | 441.6 |  |
+| Grok 4.7 | xAI | 34 | 1.350 | 2 | 6 | 25.2 |  |
+| Mistral 5 Nano | Mistral | 33 | 0.0597 | 0.1 | 0.3 | 552.8 |  |
+| Tencent Hy4 | Tencent | 32 | 0.450 | 0.834 | 2.501 | 71.1 |  |
+| DeepSeek V4.1 Flash 1017 | DeepSeek | 31 | 0.180 | 0.3 | 1.2 | 172.2 |  |
+| Ling 3.2 Flash | InclusionAI | 29 | 0.0475 | 0.075 | 0.22 | 610.5 | YES |
+| ERNIE 5.5 Flash Preview | Baidu | 29 | 0.190 | 0.28 | 1.13 | 152.6 |  |
+| Inkling 2 Small | Thinking Machines | 28 | 0.180 | 0.3 | 1 | 155.6 |  |
+| MiMo-V2.6-Pro | Xiaomi | 27 | 0.180 | 0.435 | 0.87 | 150.0 |  |
+| GLM-5.3 Flash | Z.ai | 26 | 0.100 | 0.15 | 0.5 | 260.0 |  |
+| Qwen4 35B A3B | Alibaba | 24 | 0.0501 | 0.06 | 0.36 | 479.0 |  |
+| GPT-6 Luna | OpenAI | 24 | 0.077 | 0.1 | 0.5 | 311.7 |  |
+| Mistral Large 4 | Mistral | 24 | 0.400 | 0.7 | 2.1 | 60.0 |  |
+| Solar Mini 4.5 | Upstage | 23 | 0.067 | 0.1 | 0.4 | 343.3 |  |
+| Tencent Hy4 Flash | Tencent | 22 | 0.0442 | 0.07 | 0.28 | 497.7 | YES |
 
-**Frontier (9, v5.0.2):** Tencent Hy4 Flash ($0.0442) → Ling 3.2 Flash ($0.0475) → Muse Ember 1.1 ($0.0504) → MiniMax-M4 ($0.51) → GPT-6.1 Terra ($0.73) → Gemini 4 Hydrogen ($1.10) → GPT-6.2 Sol ($1.47) → Gemini 4 Neon ($2.21) → Claude Fable 5.2 ($5.74).
+**Frontier (9, v5.1):** Tencent Hy4 Flash ($0.0442) → Ling 3.2 Flash ($0.0475) → Muse Ember 1.1 ($0.0504) → DeepSeek V4.1 Flash 1214 ($0.18) → MiniMax-M4 ($0.51) → GPT-6.1 Terra ($0.73) → Gemini Helium ($1.10) → Gemini 4 Neon ($2.21) → Claude Fable 5.2 ($5.74).
+
+**Rebased to v5.1 on 19 Dec 2026** (from v5.0.2): 25 rows moved to blank rows (no v5.1 score, or below floor 20).
 
 **Rebase history:** the chart was rebased from Index v4.3.2 to **v5.0.1 on 6 Nov 2026**
 (AA launched v5.0 on 27 Oct, v5.0.1 on 3 Nov). 25 models whose AA pages now show no
