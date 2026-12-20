@@ -2,12 +2,12 @@
 
 **Repo:** https://github.com/sonnylazuardi/model-value-frontier
 **Live URL:** https://vps.sonnylab.com/model-value-2026-07.html
-**Last updated:** 19 December 2026 (Index v5.1)
+**Last updated:** 21 December 2026 (Index v5.1 + converted v5.0.2 estimates)
 **File in this repo:** `model-value-2026-07.html` (do NOT rename — the live URL depends on it)
 
 You are an AI agent on a **different machine** with **no access** to the serving box.
-Your job: edit the chart, commit, push. A болезнен process on the server pulls
-and deploys. You never deploy — you only push.
+Your job: edit the chart, commit, push. Deploying is a separate step on the
+serving box (section 8). You never deploy — you only push.
 
 ---
 
@@ -79,6 +79,23 @@ Never invent numbers. In particular:
 - `$0` / free preview pricing → unplottable (no log-axis position, infinite pts/$).
 - Subscription-only pricing → not a per-token price.
 - No AA entry (stealth models, scoring lag ~3–5 days after release) → wait, keep blank.
+
+### Estimates (added 21 Dec 2026, owner's decision)
+When AA withdraws a model's score on a new Index version, the model may stay on the
+chart as an **estimate**: its score on the previous version, converted with a
+straight line fit on every model AA scored on both versions. On the v5.0.2 → v5.1
+move the fit is `v5.1 = 0.955 × v5.0.2 − 1.23` (34 models, residual SD 0.9, max 1.9).
+Rules:
+- DATA row gets `est:true, v50:<old score>`; `idx` is the rounded conversion. The
+  page draws it as a hollow dot, outlined bar and "~N est." table cell.
+- Estimates are **excluded from the frontier** (the frontier code filters `!d.est`).
+- Only one version step: never chain conversions (e.g. v4 → v5.0 → v5.1).
+- Prices are re-read from the model's AA page like any other row.
+- If AA scores the model again on the current version, replace the estimate with the
+  real score and drop `est`/`v50`.
+- On the next Index rebase, refit the line on the new overlap and reconvert.
+- `quiet:true` hides a scatter label until hover/highlight; use only where labels
+  cannot be placed without overlap.
 
 ---
 
@@ -208,7 +225,9 @@ side's changes, and even sequential full-block rewrites race. Protocol:
 
 ---
 
-## 6. Current dataset (35 plotted, Index v5.1, as of 19 Dec 2026)
+## 6. Current dataset (35 scored + 23 estimates plotted, Index v5.1, as of 21 Dec 2026)
+
+> The 23 estimates are the `est:true` rows at the end of `DATA`; they are not listed below.
 
 | Model | Maker | Index (v5.1) | Blended $/1M | In | Out | Pts/$ | Frontier |
 |---|---|---|---|---|---|---|---|
