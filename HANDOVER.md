@@ -2,7 +2,7 @@
 
 **Repo:** https://github.com/sonnylazuardi/model-value-frontier
 **Live URL:** https://vps.sonnylab.com/model-value-2026-07.html
-**Last updated:** 21 December 2026 (Index v5.1 + converted v5.0.2 estimates)
+**Last updated:** 22 December 2026 (Index v5.1 + converted v5.0.2 estimates)
 **File in this repo:** `model-value-2026-07.html` (do NOT rename — the live URL depends on it)
 
 You are an AI agent on a **different machine** with **no access** to the serving box.
@@ -225,15 +225,17 @@ side's changes, and even sequential full-block rewrites race. Protocol:
 
 ---
 
-## 6. Current dataset (35 scored + 23 estimates plotted, Index v5.1, as of 21 Dec 2026)
+## 6. Current dataset (37 scored + 23 estimates plotted, Index v5.1, as of 22 Dec 2026)
 
 > The 23 estimates are the `est:true` rows at the end of `DATA`; they are not listed below.
 
 | Model | Maker | Index (v5.1) | Blended $/1M | In | Out | Pts/$ | Frontier |
 |---|---|---|---|---|---|---|---|
-| Claude Fable 5.2 | Anthropic | 62 | 5.740 | 8 | 40 | 10.8 | YES |
+| Claude Opus 5.6 | Anthropic | 65 | 2.940 | 4 | 20 | 22.1 | YES |
+| Claude Fable 5.2 | Anthropic | 62 | 5.740 | 8 | 40 | 10.8 |  |
 | GPT-6.3 Astra | OpenAI | 61 | 5.880 | 8 | 40 | 10.4 |  |
-| Gemini 4 Neon | Google | 59 | 2.210 | 3 | 15 | 26.7 | YES |
+| Claude Sonnet 5.6 | Anthropic | 59 | 1.470 | 2 | 10 | 40.1 | YES |
+| Gemini 4 Neon | Google | 59 | 2.210 | 3 | 15 | 26.7 |  |
 | Gemini Helium | Google | 55 | 1.100 | 1.5 | 7.5 | 50.0 | YES |
 | Claude Opus 5.5 | Anthropic | 55 | 2.940 | 4 | 20 | 18.7 |  |
 | Gemini 4 Carbon | Google | 55 | 2.940 | 4 | 20 | 18.7 |  |
@@ -267,7 +269,7 @@ side's changes, and even sequential full-block rewrites race. Protocol:
 | Solar Mini 4.5 | Upstage | 23 | 0.067 | 0.1 | 0.4 | 343.3 |  |
 | Tencent Hy4 Flash | Tencent | 22 | 0.0442 | 0.07 | 0.28 | 497.7 | YES |
 
-**Frontier (9, v5.1):** Tencent Hy4 Flash ($0.0442) → Ling 3.2 Flash ($0.0475) → Muse Ember 1.1 ($0.0504) → DeepSeek V4.1 Flash 1214 ($0.18) → MiniMax-M4 ($0.51) → GPT-6.1 Terra ($0.73) → Gemini Helium ($1.10) → Gemini 4 Neon ($2.21) → Claude Fable 5.2 ($5.74).
+**Frontier (9, v5.1, 22 Dec):** Tencent Hy4 Flash ($0.0442) → Ling 3.2 Flash ($0.0475) → Muse Ember 1.1 ($0.0504) → DeepSeek V4.1 Flash 1214 ($0.18) → MiniMax-M4 ($0.51) → GPT-6.1 Terra ($0.73) → Gemini Helium ($1.10) → Claude Sonnet 5.6 ($1.47) → Claude Opus 5.6 ($2.94).
 
 **Rebased to v5.1 on 19 Dec 2026** (from v5.0.2): 25 rows moved to blank rows (no v5.1 score, or below floor 20).
 
