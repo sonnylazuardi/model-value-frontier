@@ -225,7 +225,7 @@ side's changes, and even sequential full-block rewrites race. Protocol:
 
 ---
 
-## 6. Current dataset (37 scored + 23 estimates plotted, Index v5.1, as of 22 Dec 2026)
+## 6. Current dataset (39 scored + 23 estimates plotted, Index v5.1, as of 22 Dec 2026)
 
 > The 23 estimates are the `est:true` rows at the end of `DATA`; they are not listed below.
 
@@ -243,12 +243,14 @@ side's changes, and even sequential full-block rewrites race. Protocol:
 | Claude Sonnet 5.5 | Anthropic | 52 | 1.470 | 2 | 10 | 35.4 |  |
 | Gemini 4 Hydrogen | Google | 50 | 1.100 | 1.5 | 7.5 | 45.5 |  |
 | GPT-6.1 Terra | OpenAI | 47 | 0.730 | 1 | 5 | 64.4 | YES |
-| MiniMax-M4 | MiniMax | 43 | 0.510 | 0.8 | 3.1 | 84.3 | YES |
+| Kimi K3.2 Flash | Moonshot | 43 | 0.180 | 0.3 | 1.2 | 238.9 | YES |
+| MiniMax-M4 | MiniMax | 43 | 0.510 | 0.8 | 3.1 | 84.3 |  |
 | Kimi K3.1 Pro | Moonshot | 43 | 1.540 | 2 | 10 | 27.9 |  |
 | Muse Wonder | Meta | 40 | 2.940 | 4 | 20 | 13.6 |  |
 | Qwen4 Max | Alibaba | 39 | 0.800 | 1.5 | 4.5 | 48.8 |  |
-| DeepSeek V4.1 Flash 1214 | DeepSeek | 38 | 0.180 | 0.3 | 1.2 | 211.1 | YES |
+| DeepSeek V4.1 Flash 1214 | DeepSeek | 38 | 0.180 | 0.3 | 1.2 | 211.1 |  |
 | Muse Ember 1.1 | Meta | 37 | 0.0504 | 0.07 | 0.35 | 734.1 | YES |
+| SubQ Savant 1.5 | Subquadratic | 37 | 0.077 | 0.1 | 0.5 | 480.5 |  |
 | Mistral 5 Flash | Mistral | 37 | 0.120 | 0.21 | 0.6 | 308.3 |  |
 | GLM-5.4 | Z.ai | 37 | 0.900 | 1.4 | 4.4 | 41.1 |  |
 | Step 5 | StepFun | 36 | 0.540 | 1 | 2.7 | 66.7 |  |
@@ -258,18 +260,18 @@ side's changes, and even sequential full-block rewrites race. Protocol:
 | Mistral 5 Nano | Mistral | 33 | 0.0597 | 0.1 | 0.3 | 552.8 |  |
 | Tencent Hy4 | Tencent | 32 | 0.450 | 0.834 | 2.501 | 71.1 |  |
 | DeepSeek V4.1 Flash 1017 | DeepSeek | 31 | 0.180 | 0.3 | 1.2 | 172.2 |  |
-| Ling 3.2 Flash | InclusionAI | 29 | 0.0475 | 0.075 | 0.22 | 610.5 | YES |
+| Ling 3.2 Flash | InclusionAI | 29 | 0.190 | 0.3 | 0.9 | 152.6 |  |
 | ERNIE 5.5 Flash Preview | Baidu | 29 | 0.190 | 0.28 | 1.13 | 152.6 |  |
 | Inkling 2 Small | Thinking Machines | 28 | 0.180 | 0.3 | 1 | 155.6 |  |
 | MiMo-V2.6-Pro | Xiaomi | 27 | 0.180 | 0.435 | 0.87 | 150.0 |  |
 | GLM-5.3 Flash | Z.ai | 26 | 0.100 | 0.15 | 0.5 | 260.0 |  |
-| Qwen4 35B A3B | Alibaba | 24 | 0.0501 | 0.06 | 0.36 | 479.0 |  |
+| Qwen4 35B A3B | Alibaba | 24 | 0.0501 | 0.06 | 0.36 | 479.0 | YES |
 | GPT-6 Luna | OpenAI | 24 | 0.077 | 0.1 | 0.5 | 311.7 |  |
 | Mistral Large 4 | Mistral | 24 | 0.400 | 0.7 | 2.1 | 60.0 |  |
 | Solar Mini 4.5 | Upstage | 23 | 0.067 | 0.1 | 0.4 | 343.3 |  |
 | Tencent Hy4 Flash | Tencent | 22 | 0.0442 | 0.07 | 0.28 | 497.7 | YES |
 
-**Frontier (9, v5.1, 22 Dec):** Tencent Hy4 Flash ($0.0442) → Ling 3.2 Flash ($0.0475) → Muse Ember 1.1 ($0.0504) → DeepSeek V4.1 Flash 1214 ($0.18) → MiniMax-M4 ($0.51) → GPT-6.1 Terra ($0.73) → Gemini Helium ($1.10) → Claude Sonnet 5.6 ($1.47) → Claude Opus 5.6 ($2.94).
+**Frontier (8, v5.1, 22 Dec):** Tencent Hy4 Flash ($0.0442) → Qwen4 35B A3B ($0.0501) → Muse Ember 1.1 ($0.0504) → Kimi K3.2 Flash ($0.18) → GPT-6.1 Terra ($0.73) → Gemini Helium ($1.10) → Claude Sonnet 5.6 ($1.47) → Claude Opus 5.6 ($2.94).
 
 **Rebased to v5.1 on 19 Dec 2026** (from v5.0.2): 25 rows moved to blank rows (no v5.1 score, or below floor 20).
 
@@ -298,6 +300,14 @@ rows, each with its reason in the row tooltip.
 | **GPT-6 Sol (Daybreak Blue)** (8 Oct) | Trusted-access variant; AA shows no Intelligence Index on its model page. |
 
 ### Calendar watches (check on/after these dates)
+
+- **Kimi K3.2 Flash** (added 22 Dec 2026): priced from Moonshot's own list
+  (platform.kimi.ai/docs/pricing/chat) because AA shows no price and the API is not
+  open yet (contact sales). When it opens, confirm the price, then drop the row's
+  `note` and the caveat in the 22 Dec bullet. If it never opens, remove the row:
+  DeepSeek V4.1 Flash 1214 and MiniMax-M4 return to the frontier.
+- **27 Dec 2026** — SubQ Savant 1.5's 50% launch promo ends. The chart uses list
+  price ($0.10/$0.50); if the lower price becomes permanent it would lead the budget end.
 
 - ~~14 Sept 2026 12:00 Beijing~~ — `deepseek-v4-pro` routes to V4.1 Flash
   (verify whether the charted Pro 0813 row needs succession; check AA).
