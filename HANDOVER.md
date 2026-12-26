@@ -2,7 +2,7 @@
 
 **Repo:** https://github.com/sonnylazuardi/model-value-frontier
 **Live URL:** https://vps.sonnylab.com/model-value-2026-07.html
-**Last updated:** 22 December 2026 (Index v5.1 + converted v5.0.2 estimates)
+**Last updated:** 26 December 2026 (Index v5.1.1 + converted v5.0.2 estimates)
 **File in this repo:** `model-value-2026-07.html` (do NOT rename — the live URL depends on it)
 
 You are an AI agent on a **different machine** with **no access** to the serving box.
@@ -84,7 +84,8 @@ Never invent numbers. In particular:
 When AA withdraws a model's score on a new Index version, the model may stay on the
 chart as an **estimate**: its score on the previous version, converted with a
 straight line fit on every model AA scored on both versions. On the v5.0.2 → v5.1
-move the fit is `v5.1 = 0.955 × v5.0.2 − 1.23` (34 models, residual SD 0.9, max 1.9).
+move the fit was `v5.1 = 0.955 × v5.0.2 − 1.23`. AA moved to v5.1.1 on 23 Dec 2026, so it was refit
+directly from v5.0.2 on 26 Dec: `v5.1.1 = 0.954 × v5.0.2 − 1.03` (34 models, residual SD 0.9, max 2.1).
 Rules:
 - DATA row gets `est:true, v50:<old score>`; `idx` is the rounded conversion. The
   page draws it as a hollow dot, outlined bar and "~N est." table cell.
@@ -225,11 +226,11 @@ side's changes, and even sequential full-block rewrites race. Protocol:
 
 ---
 
-## 6. Current dataset (39 scored + 23 estimates plotted, Index v5.1, as of 22 Dec 2026)
+## 6. Current dataset (41 scored + 23 estimates plotted, Index v5.1.1, as of 26 Dec 2026)
 
 > The 23 estimates are the `est:true` rows at the end of `DATA`; they are not listed below.
 
-| Model | Maker | Index (v5.1) | Blended $/1M | In | Out | Pts/$ | Frontier |
+| Model | Maker | Index (v5.1.1) | Blended $/1M | In | Out | Pts/$ | Frontier |
 |---|---|---|---|---|---|---|---|
 | Claude Opus 5.6 | Anthropic | 65 | 2.940 | 4 | 20 | 22.1 | YES |
 | Claude Fable 5.2 | Anthropic | 62 | 5.740 | 8 | 40 | 10.8 |  |
@@ -241,26 +242,28 @@ side's changes, and even sequential full-block rewrites race. Protocol:
 | Gemini 4 Carbon | Google | 55 | 2.940 | 4 | 20 | 18.7 |  |
 | GPT-6.2 Sol | OpenAI | 54 | 1.470 | 2 | 10 | 36.7 |  |
 | Claude Sonnet 5.5 | Anthropic | 52 | 1.470 | 2 | 10 | 35.4 |  |
-| Gemini 4 Hydrogen | Google | 50 | 1.100 | 1.5 | 7.5 | 45.5 |  |
+| Gemini 4 Hydrogen | Google | 51 | 1.100 | 1.5 | 7.5 | 46.4 |  |
 | GPT-6.1 Terra | OpenAI | 47 | 0.730 | 1 | 5 | 64.4 | YES |
-| Kimi K3.2 Flash | Moonshot | 43 | 0.180 | 0.3 | 1.2 | 238.9 | YES |
+| Kimi K3.2 Flash | Moonshot | 44 | 0.180 | 0.3 | 1.2 | 244.4 | YES |
 | MiniMax-M4 | MiniMax | 43 | 0.510 | 0.8 | 3.1 | 84.3 |  |
 | Kimi K3.1 Pro | Moonshot | 43 | 1.540 | 2 | 10 | 27.9 |  |
+| Ling 3.3 Flash | InclusionAI | 41 | 0.230 | 0.35 | 1.4 | 178.3 |  |
+| DeepSeek V4.1 Flash 1214 | DeepSeek | 40 | 0.180 | 0.3 | 1.2 | 222.2 |  |
 | Muse Wonder | Meta | 40 | 2.940 | 4 | 20 | 13.6 |  |
 | Qwen4 Max | Alibaba | 39 | 0.800 | 1.5 | 4.5 | 48.8 |  |
-| DeepSeek V4.1 Flash 1214 | DeepSeek | 38 | 0.180 | 0.3 | 1.2 | 211.1 |  |
+| SubQ Savant 1.5 | Subquadratic | 38 | 0.077 | 0.1 | 0.5 | 493.5 | YES |
 | Muse Ember 1.1 | Meta | 37 | 0.0504 | 0.07 | 0.35 | 734.1 | YES |
-| SubQ Savant 1.5 | Subquadratic | 37 | 0.077 | 0.1 | 0.5 | 480.5 |  |
 | Mistral 5 Flash | Mistral | 37 | 0.120 | 0.21 | 0.6 | 308.3 |  |
+| Step 5 | StepFun | 37 | 0.540 | 1 | 2.7 | 68.5 |  |
 | GLM-5.4 | Z.ai | 37 | 0.900 | 1.4 | 4.4 | 41.1 |  |
-| Step 5 | StepFun | 36 | 0.540 | 1 | 2.7 | 66.7 |  |
 | Amazon Ergo | Amazon | 35 | 0.520 | 1 | 3 | 67.3 |  |
+| Mistral 5 Nano | Mistral | 34 | 0.0597 | 0.1 | 0.3 | 569.5 |  |
 | Claude Haiku 5.5 | Anthropic | 34 | 0.077 | 0.1 | 0.5 | 441.6 |  |
 | Grok 4.7 | xAI | 34 | 1.350 | 2 | 6 | 25.2 |  |
-| Mistral 5 Nano | Mistral | 33 | 0.0597 | 0.1 | 0.3 | 552.8 |  |
 | Tencent Hy4 | Tencent | 32 | 0.450 | 0.834 | 2.501 | 71.1 |  |
 | DeepSeek V4.1 Flash 1017 | DeepSeek | 31 | 0.180 | 0.3 | 1.2 | 172.2 |  |
-| Ling 3.2 Flash | InclusionAI | 29 | 0.190 | 0.3 | 0.9 | 152.6 |  |
+| Muse Glimmer 1.5 | Meta | 31 | 0.210 | 0.3 | 1.2 | 147.6 |  |
+| Ling 3.2 Flash | InclusionAI | 30 | 0.190 | 0.3 | 0.9 | 157.9 |  |
 | ERNIE 5.5 Flash Preview | Baidu | 29 | 0.190 | 0.28 | 1.13 | 152.6 |  |
 | Inkling 2 Small | Thinking Machines | 28 | 0.180 | 0.3 | 1 | 155.6 |  |
 | MiMo-V2.6-Pro | Xiaomi | 27 | 0.180 | 0.435 | 0.87 | 150.0 |  |
@@ -271,7 +274,7 @@ side's changes, and even sequential full-block rewrites race. Protocol:
 | Solar Mini 4.5 | Upstage | 23 | 0.067 | 0.1 | 0.4 | 343.3 |  |
 | Tencent Hy4 Flash | Tencent | 22 | 0.0442 | 0.07 | 0.28 | 497.7 | YES |
 
-**Frontier (8, v5.1, 22 Dec):** Tencent Hy4 Flash ($0.0442) → Qwen4 35B A3B ($0.0501) → Muse Ember 1.1 ($0.0504) → Kimi K3.2 Flash ($0.18) → GPT-6.1 Terra ($0.73) → Gemini Helium ($1.10) → Claude Sonnet 5.6 ($1.47) → Claude Opus 5.6 ($2.94).
+**Frontier (9, v5.1.1, 26 Dec):** Tencent Hy4 Flash ($0.0442) → Qwen4 35B A3B ($0.0501) → Muse Ember 1.1 ($0.0504) → SubQ Savant 1.5 ($0.077) → Kimi K3.2 Flash ($0.18) → GPT-6.1 Terra ($0.73) → Gemini Helium ($1.10) → Claude Sonnet 5.6 ($1.47) → Claude Opus 5.6 ($2.94).
 
 **Rebased to v5.1 on 19 Dec 2026** (from v5.0.2): 25 rows moved to blank rows (no v5.1 score, or below floor 20).
 
@@ -301,11 +304,13 @@ rows, each with its reason in the row tooltip.
 
 ### Calendar watches (check on/after these dates)
 
-- **Kimi K3.2 Flash** (added 22 Dec 2026): priced from Moonshot's own list
-  (platform.kimi.ai/docs/pricing/chat) because AA shows no price and the API is not
-  open yet (contact sales). When it opens, confirm the price, then drop the row's
-  `note` and the caveat in the 22 Dec bullet. If it never opens, remove the row:
-  DeepSeek V4.1 Flash 1214 and MiniMax-M4 return to the frontier.
+- **Ling 3.3 Flash** (added 26 Dec 2026): priced from Ant Ling's own page
+  (developer.ant-ling.com/en/docs/models/price/, USD third-party table) because AA shows no
+  price. When AA lists one, use it and drop the row's `note`.
+- **SubQ Savant 1.5 vs Muse Ember 1.1**: 37.5 vs 37.4 before rounding on v5.1.1. SubQ holds its
+  rung only through rounding; re-check whenever AA re-scores either.
+- **Waiting for an AA score** (blank rows): Tencent Hy4.1 Flash ($0.0441 list, same as Hy4 Flash),
+  INTELLECT-4 ($0.067), dfs-flash1 (also no price).
 - **27 Dec 2026** — SubQ Savant 1.5's 50% launch promo ends. The chart uses list
   price ($0.10/$0.50); if the lower price becomes permanent it would lead the budget end.
 
